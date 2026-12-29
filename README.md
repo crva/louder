@@ -16,7 +16,7 @@ Keep the window open while you listen. Closing it, or choosing another app, rest
 
 ## How it works
 
-1. The direct sound of the chosen app is lowered to 2%, using a channel volume that is separate from the app's own slider.
+1. Louder turns the app's original sound down to 2%, so you don't hear it twice. It uses a hidden Windows volume setting, so the app's own volume slider doesn't move.
 2. Windows captures the audio of that app only (WASAPI process loopback).
 3. Louder restores the original level, applies your boost and plays the result on the default output device.
 
